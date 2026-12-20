@@ -211,6 +211,5 @@ webapp/
 ## Deployment status
 
 - **Platform**: runs anywhere Python 3.10+ runs (local, VM, container)
-- **Status**: ✅ working locally; public demo URL available while the sandbox is live
 - **Stack**: LangChain · LangGraph · FAISS · BM25 · FastAPI · Tailwind
 - **Not Cloudflare Pages**: FAISS and the Python RAG stack need a real runtime
