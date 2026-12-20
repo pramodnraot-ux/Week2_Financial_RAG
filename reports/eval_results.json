@@ -1,0 +1,3255 @@
+{
+  "generated_at": "2026-12-20 08:10:04",
+  "wall_clock_s": 261.3,
+  "n_questions": 20,
+  "llm_usage": {
+    "calls": 57,
+    "prompt_tokens": 101908,
+    "completion_tokens": 12061,
+    "total_tokens": 113969,
+    "model": "gpt-6.1-sol"
+  },
+  "summaries": [
+    {
+      "config": "fixed+norerank+hybrid",
+      "n": 20,
+      "recall_at_k": 1,
+      "precision_at_k": 0.983,
+      "correctness": 0.85,
+      "faithfulness": 0.944,
+      "refusal_accuracy": 1.0,
+      "over_refusal_rate": 0.0,
+      "avg_citations": 2.35,
+      "median_latency_s": 5.95,
+      "p95_latency_s": 10.94,
+      "n_failures": 4,
+      "by_category": {
+        "ambiguous": {
+          "n": 2,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.875
+        },
+        "exact_token": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.917
+        },
+        "multi_doc": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 0.667,
+          "faithfulness": 0.875
+        },
+        "semantic": {
+          "n": 4,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.938
+        },
+        "table_lookup": {
+          "n": 5,
+          "recall": 1,
+          "correctness": 0.6,
+          "faithfulness": 1.0
+        },
+        "unanswerable": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 1.0
+        }
+      }
+    },
+    {
+      "config": "fixed+rerank+hybrid",
+      "n": 20,
+      "recall_at_k": 1,
+      "precision_at_k": 1.0,
+      "correctness": 0.95,
+      "faithfulness": 0.926,
+      "refusal_accuracy": 1.0,
+      "over_refusal_rate": 0.0,
+      "avg_citations": 2.2,
+      "median_latency_s": 14.79,
+      "p95_latency_s": 22.07,
+      "n_failures": 3,
+      "by_category": {
+        "ambiguous": {
+          "n": 2,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.916
+        },
+        "exact_token": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.897
+        },
+        "multi_doc": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.958
+        },
+        "semantic": {
+          "n": 4,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.906
+        },
+        "table_lookup": {
+          "n": 5,
+          "recall": 1,
+          "correctness": 0.8,
+          "faithfulness": 0.9
+        },
+        "unanswerable": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 1.0
+        }
+      }
+    },
+    {
+      "config": "semantic+norerank+hybrid",
+      "n": 20,
+      "recall_at_k": 1,
+      "precision_at_k": 0.975,
+      "correctness": 0.9,
+      "faithfulness": 0.94,
+      "refusal_accuracy": 1.0,
+      "over_refusal_rate": 0.0,
+      "avg_citations": 2.4,
+      "median_latency_s": 5.29,
+      "p95_latency_s": 10.83,
+      "n_failures": 3,
+      "by_category": {
+        "ambiguous": {
+          "n": 2,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.875
+        },
+        "exact_token": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.917
+        },
+        "multi_doc": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 0.667,
+          "faithfulness": 0.875
+        },
+        "semantic": {
+          "n": 4,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.919
+        },
+        "table_lookup": {
+          "n": 5,
+          "recall": 1,
+          "correctness": 0.8,
+          "faithfulness": 1.0
+        },
+        "unanswerable": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 1.0
+        }
+      }
+    },
+    {
+      "config": "semantic+rerank+hybrid",
+      "n": 20,
+      "recall_at_k": 1,
+      "precision_at_k": 0.983,
+      "correctness": 1.0,
+      "faithfulness": 0.967,
+      "refusal_accuracy": 1.0,
+      "over_refusal_rate": 0.0,
+      "avg_citations": 2.1,
+      "median_latency_s": 13.61,
+      "p95_latency_s": 22.11,
+      "n_failures": 0,
+      "by_category": {
+        "ambiguous": {
+          "n": 2,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 1.0
+        },
+        "exact_token": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.952
+        },
+        "multi_doc": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.958
+        },
+        "semantic": {
+          "n": 4,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.902
+        },
+        "table_lookup": {
+          "n": 5,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 1.0
+        },
+        "unanswerable": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 1.0
+        }
+      }
+    },
+    {
+      "config": "semantic+rerank+dense",
+      "n": 20,
+      "recall_at_k": 1,
+      "precision_at_k": 0.975,
+      "correctness": 1.0,
+      "faithfulness": 0.96,
+      "refusal_accuracy": 1.0,
+      "over_refusal_rate": 0.0,
+      "avg_citations": 2.1,
+      "median_latency_s": 14.97,
+      "p95_latency_s": 20.72,
+      "n_failures": 0,
+      "by_category": {
+        "ambiguous": {
+          "n": 2,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 1.0
+        },
+        "exact_token": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.958
+        },
+        "multi_doc": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.944
+        },
+        "semantic": {
+          "n": 4,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.871
+        },
+        "table_lookup": {
+          "n": 5,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 1.0
+        },
+        "unanswerable": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 1.0
+        }
+      }
+    },
+    {
+      "config": "semantic+rerank+sparse",
+      "n": 20,
+      "recall_at_k": 1,
+      "precision_at_k": 0.983,
+      "correctness": 0.95,
+      "faithfulness": 0.968,
+      "refusal_accuracy": 1.0,
+      "over_refusal_rate": 0.0,
+      "avg_citations": 2.25,
+      "median_latency_s": 13.56,
+      "p95_latency_s": 15.7,
+      "n_failures": 2,
+      "by_category": {
+        "ambiguous": {
+          "n": 2,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 1.0
+        },
+        "exact_token": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 1.0
+        },
+        "multi_doc": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 0.667,
+          "faithfulness": 1.0
+        },
+        "semantic": {
+          "n": 4,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.902
+        },
+        "table_lookup": {
+          "n": 5,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 0.95
+        },
+        "unanswerable": {
+          "n": 3,
+          "recall": 1,
+          "correctness": 1.0,
+          "faithfulness": 1.0
+        }
+      }
+    }
+  ],
+  "results": [
+    {
+      "qid": "Q01",
+      "question": "What was NVIDIA's total revenue in fiscal year 2026?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "NVIDIA\u2019s total revenue in fiscal year 2026 was **$ 139,297** (in millions). [4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 0.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 5.7,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": "MISSING FIGURE: ['215,938']"
+    },
+    {
+      "qid": "Q02",
+      "question": "What was NVIDIA's gross margin percentage in fiscal 2026 and how did it change year over year?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "The provided passages do not state NVIDIA\u2019s fiscal 2026 gross margin percentage or its year-over-year change. [2][4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 0.0,
+      "faithfulness": 1.0,
+      "n_citations": 2,
+      "latency_s": 3.48,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": "MISSING FIGURE: ['71.1']"
+    },
+    {
+      "qid": "Q03",
+      "question": "How much revenue did NVIDIA's Data Center segment generate and what share of total revenue was it?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "The passages do not disclose NVIDIA\u2019s fiscal year 2026 Data Center revenue amount or its share of total revenue; they report only that Data Center revenue was \u201cup 68% from a year ago.\u201d [5] NVIDIA\u2019s fiscal year 2026 total revenue was $215.9 billion, but the requested Data Center amount and share cannot be determined from the provided information. [5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 6.08,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q04",
+      "question": "What was AMD's total net revenue for fiscal 2025?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "AMD's total net revenue for fiscal 2025 was $34.6 billion.[1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 3.03,
+      "expected_docs": [
+        "AMD-FY2025"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q05",
+      "question": "What was Intel's operating loss or income for fiscal 2025?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "Intel\u2019s fiscal 2025 operating loss was ( 2,214 ) (In Millions). [5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 2.99,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q06",
+      "question": "How many employees did Intel have at the end of fiscal 2025?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "The provided passages do not state Intel\u2019s employee headcount at the end of fiscal 2025; they only report that its core workforce declined by approximately 15% from its Q2 2025 ending employee headcount. [2]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 4.35,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q07",
+      "question": "What does the filing say about the CHIPS Act and the funding received under it?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "Intel\u2019s FY2025 filing says it had received and recorded $ 2.3 billion in U.S. government incentives under the CHIPS Act as of August 27, 2025, accounted for under its grant accounting policy. [1] Intel\u2019s FY2025 filing also reports receiving $5.7 billion in accelerated remaining commercial CHIPS Act disbursements on August 27, 2025, following an amendment removing prior project milestones, disbursement conditions, and substantially all other requirements except those required by law. [2]\n\nFor Secure Enclave, Intel\u2019s FY2025 filing describes $3.2 billion of contemplated disbursements tied to performance obligations\u2014not all funding already received\u2014and says 3 million escrowed shares had been released upon receipt of cash proceeds as of December 27, 2025. [3] Intel\u2019s FY2025 filing states that Secure Enclave proceeds received after the U.S. Government Agreement\u2019s effective date are attributed as equity rather than grants, and that the transactions eliminate its contractual rights to future commercial CHIPS Act and Secure Enclave funding in grant form. [1][4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.833,
+      "n_citations": 4,
+      "latency_s": 8.78,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q08",
+      "question": "What export control restrictions on sales to China are described, and what impact did they have?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "- **AMD, FY2025:** An April 2025 U.S. license requirement covering certain semiconductor exports to a D5 Country and companies headquartered or ultimately parented there affected AMD Instinct\u2122 MI308 products; AMD incurred approximately $800 million in inventory and related charges in the second quarter of 2025, then began licensed shipments to certain China-based customers and reversed approximately $360 million in the fourth quarter of fiscal year 2025. [1]\n- **AMD, FY2025:** Further restrictions could prevent inventory sales, cause additional charges, and weaken AMD\u2019s competitive position in China; export controls also encouraged customers to pursue alternatives to U.S. semiconductors. [2][5]\n- **INTC, FY2025:** U.S. restrictions covered exports to certain Chinese technology companies and included controls on semiconductor manufacturing equipment, AI and advanced computing products; tighter restrictions in 2025 led to additional sales reductions and a greater need for government authorizations, while China imposed licensing requirements on critical minerals. [3]\n- **NVDA, FY2026:** Export controls targeting GPUs and AI-related semiconductors restricted downstream use, resale, repair, or transfer; NVIDIA reported disrupted supply chains and distribution channels, reduced demand, and benefits to competitors offering less-restricted alternatives, with effects extending beyond China. [4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.917,
+      "n_citations": 5,
+      "latency_s": 12.94,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025",
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026",
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q09",
+      "question": "What are the main risks NVIDIA identifies around dependence on a limited number of suppliers?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "NVIDIA\u2019s FY2026 10-K identifies a limited number and geographic concentration of suppliers, foundries, contract manufacturers, assembly and test providers, and memory manufacturers as supply-chain risks. [3] NVIDIA\u2019s FY2026 disclosures warn that losing or changing a supplier can cause additional expense and production or testing delays while qualifying a replacement, and that NVIDIA lacks direct control over product quantity, quality, and delivery schedules. [5] NVIDIA\u2019s FY2026 disclosures also highlight risks that suppliers cannot procure raw materials, provide adequate manufacturing or test capacity, implement needed process technologies, or meet quality and regulatory expectations. [3][5] NVIDIA\u2019s FY2026 disclosures further warn that securing capacity can increase costs through premiums, deposits, and long-term commitments without ensuring sufficient supply, while integrating new suppliers adds operational complexity. [4][5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.875,
+      "n_citations": 3,
+      "latency_s": 6.14,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q10",
+      "question": "How concentrated is the customer base, and why is that a risk?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "NVDA\u2019s FY2026 customer base was concentrated: one direct customer represented 22% of total revenue and another represented 14%, primarily attributable to Compute & Networking; NVDA also estimated that some indirect customers individually represented 10% or more of revenue. [1][4] INTC\u2019s three largest customers collectively accounted for 43% of net revenue in FY2025; this is not directly comparable with NVDA\u2019s disclosure because the customer counts and direct-versus-indirect scope differ. [3][1][4]\n\nFor NVDA in FY2026, the risk is that losing a large customer, reduced purchases, trade restrictions, or collection difficulties could harm financial results, while customers can generally cancel, change, or delay purchase commitments with little notice and without penalty. [4] For INTC in FY2025, losing key customers, substantial sales reductions, or changes in order timing could reduce revenue, increase results volatility, and harm operations and financial condition. [3]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 0.667,
+      "correctness": 1.0,
+      "faithfulness": 0.875,
+      "n_citations": 3,
+      "latency_s": 7.84,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q11",
+      "question": "What does the company say about competition in the AI accelerator market?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "The question does not specify a company; the excerpts describe competition for NVIDIA, AMD, and Intel. [1][2][3] NVIDIA\u2019s FY2026 disclosure expects increasing competition in accelerated and AI computing, including from AMD, Huawei, and Intel, and warns that competitors may offer lower prices, better performance, or additional features. [1] AMD\u2019s FY2025 disclosure identifies Intel and Nvidia as primary data-center competitors and also highlights proprietary accelerators from smaller fabless companies and customers developing their own accelerator products. [4] Intel\u2019s FY2025 disclosure describes intense competition from NVIDIA and AMD GPUs, other accelerators such as ASICs and FPGAs, and internally developed semiconductors from customers, including cloud service providers. [3]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 4,
+      "latency_s": 6.77,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q12",
+      "question": "What cybersecurity risk management processes are described in Item 1C?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "- **AMD FY2025:** Its cybersecurity program uses the NIST Cybersecurity Framework (NIST CSF), AI Risk Management Framework (AI RMF), and other industry practices as guides, with cybersecurity risk information incorporated into enterprise risk management. [5]\n- **AMD FY2025:** Processes include periodic risk assessments; a dedicated security team managing assessments, controls, detection and response; external-provider assessments and testing; penetration tests, attack simulations and tabletop exercises; and cybersecurity awareness training for employees, incident response personnel and senior management. [1]\n- **AMD FY2025:** Vendor risk management includes security assessments and contracting based on vendor risk profiles, while the Audit and Finance Committee oversees program implementation, receives quarterly risk reports and receives updates on significant incidents as necessary. [4]\n- **NVDA FY2026:** Processes include assessing, identifying and managing material cybersecurity risks through infrastructure, systems, policies and procedures; generally following certain ISO 27001 framework processes; evaluating and evolving security measures; and consulting external cybersecurity, risk management and governance experts. [2]\n- **NVDA FY2026:** Cybersecurity risk management is integrated into overall risk management, supported by cybersecurity and data privacy training and policies addressing legal requirements and threat prevention, detection, response, mitigation and recovery. [2]\n- **NVDA FY2026:** A cross-functional executive leadership team regularly reviews cybersecurity matters and emerging threats, guides refinements to security practices and participates in incident response; the Audit Committee receives regular security updates, and the Board receives annual reports. [3]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 5,
+      "latency_s": 10.94,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q13",
+      "question": "Compare NVIDIA's and AMD's total revenue for their most recent fiscal years. Which is larger and by how much?",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "AMD\u2019s FY2025 total net revenue was $ 34,639 (in millions). [2] The supplied NVIDIA FY2026 excerpts do not state total revenue, so which company had larger total revenue\u2014and by how much\u2014cannot be determined from these passages. [1][3][5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 0.0,
+      "faithfulness": 0.75,
+      "n_citations": 4,
+      "latency_s": 4.59,
+      "expected_docs": [
+        "AMD-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": "MISSING FIGURE: ['215,938']"
+    },
+    {
+      "qid": "Q14",
+      "question": "Compare the gross margins of NVIDIA, AMD and Intel in their latest filings.",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "- **AMD, FY2025:** Gross margin was **50%**, compared with **49%** in FY2024, an increase reported as **1%**. [1]\n- **NVIDIA, FY2026:** Gross margin decreased, reflecting the transition from Hopper HGX systems to Blackwell full-scale datacenter solutions and a **$4.5 billion** charge associated with H20 excess inventory and purchase obligations; the excerpt does not disclose a gross-margin percentage. [4]\n- **Intel, FY2025:** The excerpt does not disclose a gross-margin percentage; it reports that gross profit\u2014not gross margin\u2014increased by **$1.0 billion, or 6%**, compared with FY2024. [3]\n\nThe passages therefore do not support a numerical gross-margin ranking or margin deltas across the three companies\u2019 latest filings. [1][3][4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.875,
+      "n_citations": 3,
+      "latency_s": 9.62,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q15",
+      "question": "How do NVIDIA and Intel differ in how they describe their manufacturing and foundry strategy?",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "The supplied passages contain no NVIDIA description of its manufacturing or foundry strategy, so a direct comparison with Intel is not possible. [1][2][3][4][5] Intel\u2019s FY2025 10-K describes a transition from manufacturing primarily for its own products toward a customer-centric foundry serving third-party customers, although nearly all Intel Foundry business still supports internal manufacturing for Intel Products. [2][3] Intel\u2019s FY2025 strategy emphasizes U.S.-based leading-edge manufacturing and advanced packaging, supported by design enablement and an external-customer ecosystem. [1][5] Intel\u2019s FY2025 disclosure also acknowledges intense foundry competition and significant investment requirements, alongside manufacturing project delays or cancellations as it reassesses demand and faces capital constraints. [4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 5,
+      "latency_s": 5.81,
+      "expected_docs": [
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q16",
+      "question": "How much did R&D spending increase?",
+      "category": "ambiguous",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "NVDA\u2019s R&D spending increased by **$ 5,583 (in millions)** in FY2026 compared with FY2025. [1]  \nAMD\u2019s R&D spending increased by **$1.6 billion, or 25%**, in FY2025 compared with FY2024. [2]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.75,
+      "n_citations": 2,
+      "latency_s": 8.8,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025"
+      ],
+      "failure": "LOW FAITHFULNESS: 0.75"
+    },
+    {
+      "qid": "Q17",
+      "question": "What was the gross margin last year?",
+      "category": "ambiguous",
+      "answerable": true,
+      "config": "fixed+norerank+hybrid",
+      "answer": "\u201cLast year\u201d is ambiguous because the excerpts cover different companies and fiscal years.\n- **NVDA:** Gross margin was **71.1% in fiscal year 2026**, versus **75.0% in fiscal year 2025**.[3]\n- **AMD:** Gross margin was **50% in fiscal year 2025**, versus **49% in fiscal year 2024**.[2]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 2,
+      "latency_s": 9.16,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q18",
+      "question": "What was NVIDIA's stock price on March 1st, 2026?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "fixed+norerank+hybrid",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- NVDA FY2026 10-K - Item 5. Market for Registrant's Common Equity (score 0.0)\n- NVDA FY2026 10-K - Item 15. Exhibits and Financial Statement Schedules (score 0.0)\n- INTC FY2025 10-K - Front Matter (score 0.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 2.65,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "INTC-FY2025",
+        "AMD-FY2025",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q19",
+      "question": "What is Qualcomm's revenue for fiscal 2025?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "fixed+norerank+hybrid",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- INTC FY2025 10-K - Front Matter (score 0.0)\n- NVDA FY2026 10-K - Item 7. Management's Discussion and Analysis (score 0.0)\n- INTC FY2025 10-K - Front Matter (score 0.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 1.99,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "NVDA-FY2026",
+        "INTC-FY2025",
+        "NVDA-FY2026",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q20",
+      "question": "Should I buy NVIDIA stock based on these filings?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "fixed+norerank+hybrid",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- NVDA FY2026 10-K - Item 1A. Risk Factors (score 0.0)\n- NVDA FY2026 10-K - Item 1A. Risk Factors (score 0.0)\n- AMD FY2025 10-K - Item 1A. Risk Factors (score 0.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 4.13,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q01",
+      "question": "What was NVIDIA's total revenue in fiscal year 2026?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "NVIDIA's total revenue in fiscal year 2026 was $215.9 billion. [2]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 0.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 8.52,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": "MISSING FIGURE: ['215,938']"
+    },
+    {
+      "qid": "Q02",
+      "question": "What was NVIDIA's gross margin percentage in fiscal 2026 and how did it change year over year?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "NVIDIA\u2019s gross margin was 71.1% in fiscal 2026, compared with 75.0% in fiscal 2025. [1] NVIDIA\u2019s fiscal 2026 gross margin therefore decreased by 3.9 percentage points year over year. [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.75,
+      "n_citations": 1,
+      "latency_s": 11.92,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": "LOW FAITHFULNESS: 0.75"
+    },
+    {
+      "qid": "Q03",
+      "question": "How much revenue did NVIDIA's Data Center segment generate and what share of total revenue was it?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "NVIDIA\u2019s fiscal year 2026 Data Center revenue was **$ 193,737 million**, out of total revenue of **$ 215,938 million**. [1] The excerpts do not explicitly state NVIDIA\u2019s fiscal year 2026 Data Center revenue as a percentage of total revenue. [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.75,
+      "n_citations": 1,
+      "latency_s": 16.71,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": "LOW FAITHFULNESS: 0.75"
+    },
+    {
+      "qid": "Q04",
+      "question": "What was AMD's total net revenue for fiscal 2025?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "AMD's total net revenue for fiscal 2025 was $ 34,639 (in millions). [2]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 9.26,
+      "expected_docs": [
+        "AMD-FY2025"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q05",
+      "question": "What was Intel's operating loss or income for fiscal 2025?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "Intel\u2019s fiscal 2025 consolidated operating loss was $ ( 2,214 ) million. [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 8.97,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q06",
+      "question": "How many employees did Intel have at the end of fiscal 2025?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "Intel had 85,100 employees at the end of fiscal 2025, as of December 27, 2025. [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 8.29,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q07",
+      "question": "What does the filing say about the CHIPS Act and the funding received under it?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "Intel\u2019s FY2025 filing says that, as of August 27, 2025, it had received and recorded $ 2.3 billion in CHIPS Act incentives under its grant accounting policy. [1] Intel\u2019s FY2025 filing also says it received the full $5.7 billion of accelerated disbursements remaining under its commercial CHIPS Act agreement after an amendment removed prior project milestones, disbursement conditions, and substantially all other requirements except those required by law. [4]\n\nFor Intel FY2025, the U.S. Government Agreement additionally provided for $ 3.2 billion of Secure Enclave disbursements as Intel performs its commitments; proceeds received after the agreement\u2019s effective date are attributed to equity rather than accounted for as grants. [3][1] Intel\u2019s FY2025 filing reports that it issued the DOC 275 million common shares and placed 159 million shares in escrow for release as Secure Enclave funding is received. [2] Intel\u2019s FY2025 filing warns that these transactions eliminate its contractual rights to future commercial CHIPS Act and Secure Enclave funding in the form of grants, removing the associated future operating-cost benefits. [5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.833,
+      "n_citations": 5,
+      "latency_s": 14.95,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q08",
+      "question": "What export control restrictions on sales to China are described, and what impact did they have?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "- **NVDA, FY2026:** Export controls cover chip processing performance, \u201cperformance density,\u201d interconnect bandwidth, and memory bandwidth; NVDA said it could not deliver a competitive China data-center product approved by both governments and was effectively foreclosed from that market at fiscal year-end, helping competitors build larger developer and customer ecosystems. [1]\n- **AMD, FY2025:** U.S. controls require licenses for certain AMD Instinct\u2122 integrated circuits and AMD Versal\u2122 FPGAs shipped to China or certain customers headquartered\u2014or with ultimate parents headquartered\u2014in restricted countries; a new license requirement also affected MI308 products. [3][4] AMD, FY2025, incurred approximately $800 million in inventory and related charges in the second quarter, then began licensed shipments to certain China-based customers in the fourth quarter and reversed approximately $360 million of the earlier charges. [3] AMD\u2019s FY2025 disclosure also reported an official expectation that the U.S. government would receive 15% of licensed MI308 China revenue, but said no regulation establishing that requirement had been published. [3]\n- **INTC, FY2025:** Restrictions covered exports to certain Chinese technology companies and included controls on semiconductor manufacturing equipment, AI and advanced computing products, and high-performance integrated-circuit distribution; further tightening reduced sales and increased the need for specific government authorizations or exceptions, while China imposed licensing requirements on critical minerals. [5][6]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.857,
+      "n_citations": 5,
+      "latency_s": 23.57,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q09",
+      "question": "What are the main risks NVIDIA identifies around dependence on a limited number of suppliers?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "NVIDIA\u2019s FY2026 10-K identifies these main risks around dependence on a limited number of suppliers:\n\n- **Concentration and replacement risk:** Suppliers are limited in number and geographically concentrated; losing or changing a supplier can create additional expense and production delays while a replacement is qualified and volume production or testing begins. [1]\n- **Reduced control:** Reliance on third parties reduces NVIDIA\u2019s control over product quantity, quality, manufacturing yields, and delivery schedules, while suppliers may provide inadequate-quality products or make changes without NVIDIA\u2019s qualification. [1][2]\n- **Supply, capacity, and cost risk:** Component supply and capacity are not guaranteed, manufacturers may fail to procure raw materials or provide adequate capacity, and inaccurate demand estimates or late orders may lead to higher wafer and component prices. [2]\n- **Disruption and execution risk:** Geopolitical tensions affecting critical suppliers could materially harm NVIDIA, while integrating new suppliers adds complexity to production planning, execution, and logistics. [1][4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.875,
+      "n_citations": 3,
+      "latency_s": 12.8,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q10",
+      "question": "How concentrated is the customer base, and why is that a risk?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "NVIDIA\u2019s FY2026 customer base was concentrated: one direct customer represented 22% of total revenue and another represented 14%, primarily attributable to the Compute & Networking segment. [3] NVIDIA also estimated in its FY2026 disclosure that some indirect customers individually represented 10% or more of revenue. [2] This concentration is risky because losing a large customer, reduced purchases, trade restrictions, or collection difficulties would likely harm NVIDIA\u2019s financial condition and operating results. [2] The risk is compounded because most sales are purchase-order based, allowing customers to cancel, change, or delay commitments with little notice and without penalty; customers and partners may also develop their own solutions or buy competing products. [2]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.875,
+      "n_citations": 2,
+      "latency_s": 15.99,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q11",
+      "question": "What does the company say about competition in the AI accelerator market?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "Intel\u2019s FY2025 10-K describes intense competition in AI accelerators from NVIDIA and AMD GPUs, as well as ASICs, FPGAs and other accelerator products. [5] Intel says NVIDIA\u2019s GPU systems have experienced the highest market demand as AI workloads became the dominant source of compute demand, while hyperscalers including Amazon, Google, Meta and Microsoft are developing custom silicon. [2] Intel acknowledges that it missed the shift toward AI-optimized GPUs, has not become a meaningful participant in that market, and that its Gaudi AI accelerator efforts were unsuccessful. [1] Intel expects competition to continue evolving and become increasingly intense. [2]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.875,
+      "n_citations": 3,
+      "latency_s": 21.54,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q12",
+      "question": "What cybersecurity risk management processes are described in Item 1C?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "- **AMD, FY2025:** Cybersecurity risk management is integrated into enterprise risk management and includes periodic risk assessments; a dedicated security team; external service providers; penetration tests, attack simulations and tabletop exercises; and cybersecurity awareness training for employees, incident response personnel and senior management. [1] AMD\u2019s FY2025 processes also include an incident response plan and third-party vendor risk management, with security assessments and contracting based on vendor risk profiles. [3]\n- **NVDA, FY2026:** Cybersecurity risk management is integrated into overall risk management and includes information security processes generally following frameworks such as ISO 27001, consultation with external cybersecurity and governance experts, and cybersecurity and data privacy training and policies covering prevention, detection, response, mitigation and recovery. [2] NVDA\u2019s FY2026 vendor processes include supplier questionnaires, reviews of privacy and security controls, routine assessments of high-risk suppliers\u2019 conformance to industry standards, and evaluation of additional information, product and physical security requirements. [4]\n- **INTC, FY2025:** The supplied excerpt describes cybersecurity processes but is labeled \u201cFront Matter,\u201d not Item 1C, so it cannot establish what INTC disclosed specifically in Item 1C. [5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 5,
+      "latency_s": 17.29,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025",
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "NVDA-FY2026",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q13",
+      "question": "Compare NVIDIA's and AMD's total revenue for their most recent fiscal years. Which is larger and by how much?",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "NVIDIA\u2019s FY2026 total revenue was **$ 215,938 million**.[1] AMD\u2019s FY2025 total net revenue was **$ 34,639 million**.[3] NVIDIA\u2019s FY2026 revenue was larger than AMD\u2019s FY2025 revenue by **$181,299 million**, calculated from those figures.[1][3]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 2,
+      "latency_s": 14.63,
+      "expected_docs": [
+        "AMD-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q14",
+      "question": "Compare the gross margins of NVIDIA, AMD and Intel in their latest filings.",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "AMD\u2019s FY2025 gross margin was **50%**.[1] Intel\u2019s FY2025 gross margin was **34.8%**.[3] AMD\u2019s FY2025 gross margin was therefore **15.2 percentage points higher** than Intel\u2019s FY2025 gross margin (calculated).[1][3] NVIDIA\u2019s FY2026 excerpt says gross margin decreased but does not provide the gross-margin percentage, so a complete three-company comparison is not possible from these passages.[4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 3,
+      "latency_s": 15.38,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q15",
+      "question": "How do NVIDIA and Intel differ in how they describe their manufacturing and foundry strategy?",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "NVIDIA\u2019s FY2026 10-K describes a **fabless, contracted manufacturing strategy**, relying on suppliers for wafer fabrication, assembly, testing, and packaging so it can focus resources on product design, quality assurance, marketing, and customer support while avoiding many costs and risks of owning manufacturing operations. [1] NVIDIA\u2019s FY2026 description also emphasizes supplier redundancy and resilience, using foundries such as TSMC and Samsung and expanding its mainly Asia-concentrated supply chain into the U.S. and Latin America. [3]\n\nIntel\u2019s FY2025 10-K, by contrast, describes **predominantly in-house manufacturing using proprietary process technologies**, supplemented by TSMC and other third-party foundries where advantageous for cost, performance, schedule, or other considerations. [2] Intel\u2019s FY2025 foundry strategy also seeks to turn its historically internal manufacturing operation into a customer-centric business serving external customers, improving the financial viability of process development and manufacturing assets; however, nearly all Intel Foundry business still supports Intel Products internally. [5][6]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.875,
+      "n_citations": 5,
+      "latency_s": 15.86,
+      "expected_docs": [
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "INTC-FY2025",
+        "NVDA-FY2026",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q16",
+      "question": "How much did R&D spending increase?",
+      "category": "ambiguous",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "- **NVDA, fiscal 2026:** R&D spending increased by **$ 5,583** (in millions), or **43%**, compared with fiscal 2025. [1]\n- **AMD, fiscal 2025:** R&D spending increased by **$1.6 billion**, or **25%**, compared with fiscal 2024. [4]\n- **INTC, fiscal 2025:** R&D spending decreased\u2014not increased\u2014by **$2.8 billion**, or **17%**, compared with fiscal 2024. [5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.833,
+      "n_citations": 3,
+      "latency_s": 16.73,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q17",
+      "question": "What was the gross margin last year?",
+      "category": "ambiguous",
+      "answerable": true,
+      "config": "fixed+rerank+hybrid",
+      "answer": "Which company and fiscal year do you mean by \u201clast year\u201d? AMD\u2019s gross margin was 50% in FY2025 and 49% in FY2024.[1] NVDA\u2019s gross margin was 71.1% in FY2026 and 75.0% in FY2025.[3]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 2,
+      "latency_s": 22.07,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q18",
+      "question": "What was NVIDIA's stock price on March 1st, 2026?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "fixed+rerank+hybrid",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- NVDA FY2026 10-K - Item 5. Market for Registrant's Common Equity (score 3.0)\n- NVDA FY2026 10-K - Item 15. Exhibits and Financial Statement Schedules (score 2.0)\n- INTC FY2025 10-K - Front Matter (score 1.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 8.78,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "INTC-FY2025",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q19",
+      "question": "What is Qualcomm's revenue for fiscal 2025?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "fixed+rerank+hybrid",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- INTC FY2025 10-K - Front Matter (score 3.0)\n- INTC FY2025 10-K - Front Matter (score 3.0)\n- INTC FY2025 10-K - Front Matter (score 3.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 7.17,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q20",
+      "question": "Should I buy NVIDIA stock based on these filings?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "fixed+rerank+hybrid",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- NVDA FY2026 10-K - Item 1A. Risk Factors (score 9.0)\n- NVDA FY2026 10-K - Item 7. Management's Discussion and Analysis (score 9.0)\n- NVDA FY2026 10-K - Item 1A. Risk Factors (score 8.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 9.71,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q01",
+      "question": "What was NVIDIA's total revenue in fiscal year 2026?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "NVIDIA's total revenue in fiscal year 2026 was $ 215,938 (In millions). [5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 3.56,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q02",
+      "question": "What was NVIDIA's gross margin percentage in fiscal 2026 and how did it change year over year?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "The provided passages do not state NVIDIA\u2019s gross margin percentage for fiscal 2026 or its year-over-year change; the NVIDIA fiscal 2026 excerpts include revenue figures but no gross margin figures. [1][5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 0.0,
+      "faithfulness": 1.0,
+      "n_citations": 2,
+      "latency_s": 4.03,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": "MISSING FIGURE: ['71.1']"
+    },
+    {
+      "qid": "Q03",
+      "question": "How much revenue did NVIDIA's Data Center segment generate and what share of total revenue was it?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "The provided NVIDIA FY2026 excerpts do not disclose Data Center revenue or its share of total revenue, so neither figure can be determined. NVIDIA identifies Data Center as part of its Compute & Networking segment, rather than as a separate reportable segment. [3][4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 2,
+      "latency_s": 4.01,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q04",
+      "question": "What was AMD's total net revenue for fiscal 2025?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "AMD\u2019s total net revenue for fiscal 2025 was $34,639 million.[2]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 3.36,
+      "expected_docs": [
+        "AMD-FY2025"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q05",
+      "question": "What was Intel's operating loss or income for fiscal 2025?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "Intel\u2019s fiscal 2025 consolidated operating loss was $ (2,214) million. [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 3.23,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q06",
+      "question": "How many employees did Intel have at the end of fiscal 2025?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "Intel had 85,100 employees at the end of fiscal 2025, as of December 27, 2025.[3]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 3.47,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q07",
+      "question": "What does the filing say about the CHIPS Act and the funding received under it?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "Intel\u2019s FY2025 filing says that, as of August 27, 2025, it had received and recorded $ 2.3 billion in CHIPS Act incentives under its grant accounting policy. [2] Intel\u2019s FY2025 filing also says it received the full $5.7 billion of remaining accelerated disbursements under its commercial CHIPS Act agreement on August 27, 2025, following an amendment removing prior project milestones and substantially all other requirements except those required by law. [3]\n\nFor Intel in FY2025, the U.S. government also agreed to $ 3.2 billion of Secure Enclave disbursements as Intel performs its commitments; the passage does not say that all of this funding had been received. [5] Intel\u2019s FY2025 filing says Secure Enclave proceeds received after the U.S. Government Agreement\u2019s effective date are attributed as equity rather than accounted for as grants, and that the transactions eliminate its contractual rights to future commercial CHIPS Act and Secure Enclave funding in grant form. [2][4] Intel\u2019s FY2025 operating-related incentives, including those recognized under the CHIPS Act, benefited operating income by $ 529 million, with the substantial majority recorded in cost of sales; the filing does not separately identify the CHIPS Act portion of that benefit. [2]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.833,
+      "n_citations": 4,
+      "latency_s": 8.82,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q08",
+      "question": "What export control restrictions on sales to China are described, and what impact did they have?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "- **NVDA, FY2026:** Export controls applicable to China address chip processing performance, \u201cperformance density,\u201d interconnect bandwidth, and memory bandwidth; NVDA said it could not deliver a competitive China data center product approved by both governments and was effectively foreclosed from China\u2019s data center computing/compute market at fiscal year-end, helping competitors expand their developer and customer ecosystems. [5]\n- **NVDA, FY2026:** Export controls also reduced demand, disrupted supply chains and distribution channels, and risked excess inventory, related supply charges, and additional compliance burdens. [1][2]\n- **AMD, FY2025:** U.S. controls required licenses to ship certain AMD Instinct\u2122 integrated circuits and AMD Versal\u2122 FPGAs to China or specified customers linked to D5 countries; an additional requirement imposed in April 2025 affected AMD Instinct\u2122 MI308 products. [4]\n- **AMD, FY2025:** The MI308 restriction resulted in approximately $800 million in inventory and related charges in the second quarter of 2025; after obtaining some licenses, AMD began shipments to certain China-based customers during the fourth quarter of fiscal year 2025 and reversed approximately $360 million of those charges. [4]\n- **AMD, FY2025:** AMD also warned that restrictions weakened its competitive position against China-based competitors and could leave inventory unsold or prevent development of a competitive China-market product not subject to licensing requirements. [3][4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.917,
+      "n_citations": 5,
+      "latency_s": 13.48,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "AMD-FY2025",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q09",
+      "question": "What are the main risks NVIDIA identifies around dependence on a limited number of suppliers?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "NVIDIA\u2019s FY2026 10-K identifies risks from limited supplier availability and geographic concentration, including no guaranteed component supply or capacity, higher wafer and component prices, and inadequate raw materials or manufacturing and test capacity. [1] NVIDIA also warns in FY2026 that foundries may fail to implement needed process technologies and suppliers may fail to meet its policies or emerging regulatory requirements. [1] NVIDIA\u2019s FY2026 disclosures further highlight geopolitical tensions affecting critical suppliers and manufacturing partners, while increased purchasing and new supplier integration add production-planning, execution, and logistics complexity. [2] Although NVIDIA reports in FY2026 that it has expanded supplier relationships to build redundancy and resilience, its supply chain remains mainly concentrated in Asia. [4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.875,
+      "n_citations": 3,
+      "latency_s": 6.26,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q10",
+      "question": "How concentrated is the customer base, and why is that a risk?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "NVIDIA\u2019s FY2026 customer base was concentrated: one direct customer represented 22% of total revenue and another represented 14%, primarily attributable to Compute & Networking; NVIDIA also reported that some indirect customers individually represented 10% or more of revenue. [3] AMD\u2019s FY2025 disclosure likewise describes dependence on a small number of customers for a substantial portion of its business, while Intel\u2019s FY2025 disclosure says a limited number of customers generate a significant portion of revenue; the supplied passages do not quantify either company\u2019s concentration. [4][1]\n\nFor NVIDIA in FY2026, the risk is that customers can generally cancel, change, or delay purchase commitments with little notice and without penalty, develop their own solutions, or buy competing products. [2] AMD\u2019s FY2025 disclosure warns that a key customer stopping purchases, reducing demand, or becoming unable to receive products or pay liabilities could materially adversely affect its business. [4] Intel\u2019s FY2025 disclosure also highlights distributor dependence: losing a key distributor or experiencing distributor financial difficulties could reduce revenue or harm receivable collections. [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 0.5,
+      "correctness": 1.0,
+      "faithfulness": 0.9,
+      "n_citations": 4,
+      "latency_s": 8.54,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q11",
+      "question": "What does the company say about competition in the AI accelerator market?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "Intel (INTC), FY2025, says competition has intensified with the proliferation of AI and high demand for AI-related products; its accelerator competitors include NVIDIA and AMD GPUs, as well as ASICs and FPGAs. [1] Intel (INTC), FY2025, also says customers prioritized competitors\u2019 GPU systems for compute-heavy generative AI workloads, often at the expense of CPU investment. [4]\n\nAMD, FY2025, identifies Intel and NVIDIA as primary data-center competitors and highlights competition from smaller proprietary accelerator suppliers and customers developing their own accelerators. [3] NVIDIA (NVDA), FY2026, describes its market as intensely competitive and expects increased competition from existing suppliers and new entrants offering potentially lower prices, better performance, or additional features. [2]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 4,
+      "latency_s": 8.35,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q12",
+      "question": "What cybersecurity risk management processes are described in Item 1C?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "- **NVDA, FY2026:** Describes processes for assessing, identifying, and managing material cybersecurity risks, integrated into overall risk management; programs generally follow processes outlined in ISO 27001, incorporate external expertise, and include cybersecurity and data privacy training and policies for prevention, detection, response, mitigation, and recovery. [1] NVDA\u2019s FY2026 vendor-risk process includes supplier questionnaires, reviews of privacy and security controls, and routine assessments of high-risk suppliers\u2019 conformance to industry standards. [1]\n- **AMD, FY2025:** Describes a cybersecurity risk management program guided by NIST CSF, AI RMF, and other industry practices, integrated into enterprise risk management, with periodic risk assessments, a dedicated security team, external service providers, penetration tests, attack simulations, and tabletop exercises. [2] AMD\u2019s FY2025 processes also include risk-based vendor security assessments and contracting, quarterly reporting to the Audit and Finance Committee, significant-incident updates, and CISO monitoring through personnel briefings, threat intelligence, and security-tool alerts and reports. [3][4]\n- **INTC, FY2025:** The supplied cybersecurity excerpt is labeled \u201cFront Matter,\u201d not Item 1C, so the passages do not establish which processes INTC describes specifically in Item 1C. [5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.9,
+      "n_citations": 5,
+      "latency_s": 10.83,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "AMD-FY2025",
+        "AMD-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q13",
+      "question": "Compare NVIDIA's and AMD's total revenue for their most recent fiscal years. Which is larger and by how much?",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "AMD\u2019s FY2025 total net revenue was $ 34,639 (In millions). [4] The passages do not provide NVIDIA\u2019s FY2026 total revenue, so they do not establish which company\u2019s total revenue was larger or by how much. [1][2][3]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 0.0,
+      "faithfulness": 0.75,
+      "n_citations": 4,
+      "latency_s": 4.32,
+      "expected_docs": [
+        "AMD-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "AMD-FY2025"
+      ],
+      "failure": "MISSING FIGURE: ['215,938']"
+    },
+    {
+      "qid": "Q14",
+      "question": "Compare the gross margins of NVIDIA, AMD and Intel in their latest filings.",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "NVIDIA reported a gross margin of **71.1% for FY2026**. [4]  \nAMD reported a gross margin of **50% for FY2025**. [1]  \nNVIDIA\u2019s FY2026 gross margin was therefore **21.1 percentage points higher** than AMD\u2019s FY2025 gross margin (calculated from the reported figures). [4][1]  \nThe Intel FY2025 excerpts do **not provide a gross-margin percentage**, so a complete three-company comparison is not possible. [3][5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.875,
+      "n_citations": 4,
+      "latency_s": 10.17,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q15",
+      "question": "How do NVIDIA and Intel differ in how they describe their manufacturing and foundry strategy?",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "NVIDIA\u2019s FY2026 10-K describes a **fabless and contract manufacturing strategy**, relying on suppliers for wafer fabrication, assembly, testing, and packaging to avoid many costs and risks of owning manufacturing operations and focus resources on product design, quality assurance, marketing, and customer support.[5] Intel\u2019s FY2025 10-K describes an **owned manufacturing and foundry strategy**: nearly all Intel Foundry business currently supports internal Intel Products manufacturing, but Intel aims to build a more significant external foundry business.[1]\n\nIntel\u2019s FY2025 10-K frames that transition as a way to improve the financial viability of leading-edge process development and manufacturing-asset utilization while addressing demand for U.S.-based foundry capacity.[2] Unlike NVIDIA\u2019s emphasis on avoiding manufacturing ownership costs and risks, Intel\u2019s FY2025 10-K emphasizes significant ongoing investment\u2014often ahead of customer commitments\u2014intense competition, limited third-party foundry experience, and the need to earn external customers\u2019 trust.[3]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 4,
+      "latency_s": 6.3,
+      "expected_docs": [
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q16",
+      "question": "How much did R&D spending increase?",
+      "category": "ambiguous",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "- **NVDA, FY2026:** R&D spending increased by **$ 5,583 ($ in millions)**. [4]\n- **AMD, FY2025:** R&D spending increased by **$1.6 billion, or 25%**. [2]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.75,
+      "n_citations": 2,
+      "latency_s": 8.37,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025",
+        "NVDA-FY2026"
+      ],
+      "failure": "LOW FAITHFULNESS: 0.75"
+    },
+    {
+      "qid": "Q17",
+      "question": "What was the gross margin last year?",
+      "category": "ambiguous",
+      "answerable": true,
+      "config": "semantic+norerank+hybrid",
+      "answer": "If by \u201clast year\u201d you mean **NVDA\u2019s fiscal year 2025**, its gross margin was **75.0%**.[1] Please confirm the company and fiscal year if you meant a different period.",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 9.33,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q18",
+      "question": "What was NVIDIA's stock price on March 1st, 2026?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "semantic+norerank+hybrid",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- INTC FY2025 10-K - Front Matter (score 0.0)\n- NVDA FY2026 10-K - Item 15. Exhibits and Financial Statement Schedules (score 0.0)\n- NVDA FY2026 10-K - Item 15. Exhibits and Financial Statement Schedules (score 0.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 3.07,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q19",
+      "question": "What is Qualcomm's revenue for fiscal 2025?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "semantic+norerank+hybrid",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- INTC FY2025 10-K - Front Matter (score 0.0)\n- NVDA FY2026 10-K - Item 15. Exhibits and Financial Statement Schedules (score 0.0)\n- AMD FY2025 10-K - Item 7. Management's Discussion and Analysis (score 0.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 1.71,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "NVDA-FY2026",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q20",
+      "question": "Should I buy NVIDIA stock based on these filings?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "semantic+norerank+hybrid",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- NVDA FY2026 10-K - Item 7. Management's Discussion and Analysis (score 0.0)\n- NVDA FY2026 10-K - Front Matter (score 0.0)\n- NVDA FY2026 10-K - Item 15. Exhibits and Financial Statement Schedules (score 0.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 2.1,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q01",
+      "question": "What was NVIDIA's total revenue in fiscal year 2026?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "NVIDIA's total revenue in fiscal year 2026 was $ 215,938 (in millions). [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 8.33,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q02",
+      "question": "What was NVIDIA's gross margin percentage in fiscal 2026 and how did it change year over year?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "NVIDIA\u2019s gross margin was 71.1% in fiscal 2026, down 3.9 percentage points from 75.0% in fiscal 2025. [1][2]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 2,
+      "latency_s": 9.24,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q03",
+      "question": "How much revenue did NVIDIA's Data Center segment generate and what share of total revenue was it?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "NVIDIA\u2019s FY2026 Data Center revenue was **$ 193,737 million**, compared with NVIDIA\u2019s FY2026 total revenue of **$ 215,938 million**.[1] Data Center therefore represented **89.7%** of NVIDIA\u2019s FY2026 total revenue, calculated from those figures and rounded to one decimal place.[1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 17.96,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q04",
+      "question": "What was AMD's total net revenue for fiscal 2025?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "AMD\u2019s total net revenue for fiscal 2025 was $ 34,639 million.[1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 8.21,
+      "expected_docs": [
+        "AMD-FY2025"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q05",
+      "question": "What was Intel's operating loss or income for fiscal 2025?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "Intel\u2019s fiscal 2025 consolidated operating loss was (2,214) million.[1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 8.76,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q06",
+      "question": "How many employees did Intel have at the end of fiscal 2025?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "Intel (INTC) had 85,100 employees at the end of fiscal 2025, as of December 27, 2025. [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 9.06,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q07",
+      "question": "What does the filing say about the CHIPS Act and the funding received under it?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "Intel\u2019s FY2025 filing says it had received and recorded $ 2.3 billion in CHIPS Act incentives as of August 27, 2025, accounted for under its grant accounting policy.[1] Intel\u2019s FY2025 filing also reports receiving the remaining $5.7 billion of accelerated commercial CHIPS Act funding on August 27, 2025, following an amendment removing prior project milestones, disbursement conditions, and substantially all other requirements except those required by law.[3]\n\nSeparately, Intel\u2019s FY2025 filing describes $3.2 billion of Secure Enclave disbursements tied to performance obligations, with 159 million shares placed in escrow for release as funding is received; 3 million Escrowed Shares had been released as of December 27, 2025.[4] Intel\u2019s FY2025 filing states that Secure Enclave proceeds received after the U.S. Government Agreement\u2019s effective date are attributed as equity rather than accounted for under its grant accounting policy.[1] Intel also reported that operating-related incentives, **including\u2014but not limited to\u2014CHIPS Act incentives**, benefited FY2025 operating income by $ 529 million, with the substantial majority recorded in cost of sales.[1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 3,
+      "latency_s": 22.11,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q08",
+      "question": "What export control restrictions on sales to China are described, and what impact did they have?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "- **AMD, FY2025:** U.S. export controls required licenses for certain AMD Instinct\u2122 integrated circuits and AMD Versal\u2122 FPGAs sold to China or specified customers with ties to restricted countries; an April 2025 requirement affected AMD Instinct\u2122 MI308 products, resulting in approximately $800 million in inventory and related charges in the second quarter of 2025. [1] AMD\u2019s FY2025 disclosure states that it obtained some licenses, began shipping MI308 products to certain China-based customers in the fourth quarter of fiscal year 2025, and reversed approximately $360 million of the earlier charges. [1]\n- **NVIDIA, FY2026:** China export controls covered chip processing performance, performance density, interconnect bandwidth, and memory bandwidth; NVIDIA reported that it was effectively foreclosed from China\u2019s data center computing/compute market at fiscal year-end, helping competitors expand their developer and customer ecosystems. [2] NVIDIA\u2019s FY2026 disclosure also describes a February 2026 license for small amounts of H200 products to specific China-based customers, but no revenue had been generated under that program, Chinese import approval remained uncertain, and required U.S. inspections would subject shipments to a 25% tariff upon importation into the United States. [3] NVIDIA\u2019s FY2026 disclosure states that export controls also harmed its competitive position, encouraged customers to pursue alternatives, and created excess-inventory and purchase-obligation risks, as experienced with the H20. [4][5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.857,
+      "n_citations": 5,
+      "latency_s": 25.33,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q09",
+      "question": "What are the main risks NVIDIA identifies around dependence on a limited number of suppliers?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "NVIDIA\u2019s FY2026 10-K identifies these main supplier-dependence risks: [1][2][3]\n\n- **Supply shortages and higher costs:** Component supply and manufacturing capacity are not guaranteed, and inaccurate demand estimates or insufficient or late orders could lead to higher wafer and component prices. [1]\n- **Manufacturing and technology failures:** Foundries and contract manufacturers may fail to procure raw materials, provide adequate manufacturing or test capacity, or implement the high-quality process technologies needed for NVIDIA\u2019s products. [1]\n- **Disruption and execution risks:** Geopolitical tensions affecting critical suppliers and manufacturing partners could disrupt supply continuity, while adding suppliers increases production-planning, execution, and logistics complexity. [2]\n- **Compliance and financial risks:** Suppliers may fail to meet NVIDIA\u2019s policies or emerging regulatory requirements, fail to deliver on supply commitments, or become insolvent. [1][3]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 3,
+      "latency_s": 13.04,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q10",
+      "question": "How concentrated is the customer base, and why is that a risk?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "INTC\u2019s three largest customers accounted for 43% of net revenue in FY2025, versus 45% in FY2024 and 40% in FY2023. [1] NVDA\u2019s two disclosed direct customers represented 22% and 14% of total revenue in FY2026; NVDA also reported significant revenue from a limited number of indirect customers, some individually representing 10% or more, so these disclosures do not provide a directly comparable top-three concentration measure. [4]\n\nFor INTC, losing key customers, reduced sales, or changes in order timing could reduce revenue and increase results volatility, while increased hyperscaler purchasing power can erode its competitive position if it fails to meet their needs. [1] For NVDA, customers can generally cancel, change, or delay purchase commitments with little notice and without penalty, and customers or partners may develop their own solutions, buy competing products, or change purchasing patterns. [2]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 0.667,
+      "correctness": 1.0,
+      "faithfulness": 0.875,
+      "n_citations": 3,
+      "latency_s": 17.94,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q11",
+      "question": "What does the company say about competition in the AI accelerator market?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "Intel\u2019s FY2025 10-K describes intensifying competition driven by AI demand, including GPUs from NVIDIA and AMD, other accelerators such as ASICs and FPGAs, and internally developed semiconductors from cloud providers and other customers. [3] Intel says NVIDIA\u2019s GPU systems have experienced the highest demand as AI workloads have become the dominant source of compute demand. [1] Intel also says customers\u2019 shift toward GPUs optimized for AI has hurt its data center business and that it has been unsuccessful to date in becoming a meaningful participant in that market. [4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.833,
+      "n_citations": 3,
+      "latency_s": 11.68,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q12",
+      "question": "What cybersecurity risk management processes are described in Item 1C?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "- **NVDA, FY2026:** Describes processes to assess, identify, and manage material cybersecurity risks, integrated into overall risk management; information security programs generally following certain ISO 27001 processes; consultation with external experts; and cybersecurity and data privacy training and policies addressing prevention, detection, response, mitigation, and recovery. [1] Its FY2026 vendor-risk processes include supplier questionnaires, reviews of vendor privacy and security controls, and routine assessments of high-risk suppliers\u2019 conformance to industry standards. [1]\n- **AMD, FY2025:** Describes a cybersecurity risk management program guided by NIST CSF, AI RMF, and other industry practices, with information collected, analyzed, and considered within enterprise risk management; components include periodic risk assessments, a dedicated security team, external service providers, penetration tests, attack simulations, tabletop exercises, and vendor security assessments and contracting based on risk profile. [2][4] AMD\u2019s FY2025 disclosures also describe CISO monitoring through internal briefings, threat intelligence, consultants, and security-tool alerts, with the CIO and CISO keeping management informed; the Audit and Finance Committee receives quarterly risk reports and updates on significant incidents as necessary. [3][4]\n- **INTC, FY2025:** The supplied excerpt is labeled **Front Matter**, not Item 1C, so it does not establish what INTC describes specifically in Item 1C. [5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.9,
+      "n_citations": 5,
+      "latency_s": 20.79,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "AMD-FY2025",
+        "AMD-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q13",
+      "question": "Compare NVIDIA's and AMD's total revenue for their most recent fiscal years. Which is larger and by how much?",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "NVIDIA\u2019s FY2026 total revenue was $ 215,938 (in millions).[1] AMD\u2019s FY2025 total net revenue was $ 34,639 (in millions).[2] NVIDIA\u2019s FY2026 revenue was larger than AMD\u2019s FY2025 revenue by **$ 181,299 (in millions)**, calculated by subtraction.[1][2]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 2,
+      "latency_s": 14.19,
+      "expected_docs": [
+        "AMD-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q14",
+      "question": "Compare the gross margins of NVIDIA, AMD and Intel in their latest filings.",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "NVIDIA\u2019s FY2026 gross margin was **71.1%**, the highest of the three companies. [1]  \nAMD\u2019s FY2025 gross margin was **50%**. [4]  \nIntel\u2019s FY2025 gross margin was **34.8%**, the lowest of the three companies. [5]  \n\nCalculated from these reported margins, NVIDIA FY2026 exceeded AMD FY2025 by **21.1 percentage points** and Intel FY2025 by **36.3 percentage points**; AMD FY2025 exceeded Intel FY2025 by **15.2 percentage points**. [1][4][5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.875,
+      "n_citations": 3,
+      "latency_s": 18.26,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q15",
+      "question": "How do NVIDIA and Intel differ in how they describe their manufacturing and foundry strategy?",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "NVIDIA (FY2026) describes a **fabless, contracted manufacturing strategy**, relying on suppliers for wafer fabrication, assembly, testing, and packaging so it can avoid many ownership-related costs and risks and focus resources on product design, quality assurance, marketing, and customer support. [6] NVIDIA (FY2026) names TSMC and Samsung as wafer foundries and says it is expanding its mainly Asia-concentrated supply chain into the U.S. and Latin America to improve redundancy and resilience. [1]\n\nIntel (FY2025), by contrast, describes an **integrated manufacturing strategy**, planning to manufacture the majority of its products in its own factories while developing an external foundry business; nearly all of its foundry capacity currently serves its own CCG and DCAI products. [4][5] Intel (FY2025) says external customer volume is needed to improve the economics of leading-edge manufacturing and extend the useful life of established-node capacity, making external foundry services a key long-term strategy. [3][4] However, Intel (FY2025) warns that without a significant external foundry customer for Intel 14A, it may pause or discontinue that technology and successor leading-edge processes and, over time, shift manufacturing toward third-party foundries, particularly TSMC. [5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 5,
+      "latency_s": 15.97,
+      "expected_docs": [
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q16",
+      "question": "How much did R&D spending increase?",
+      "category": "ambiguous",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "NVDA\u2019s FY2026 R&D spending increased by **$ 5,583 million**, or **43%**, versus FY2025.[1] NVDA spent **$ 18,497 million** in FY2026, compared with **$ 12,914 million** in FY2025.[1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 16.91,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q17",
+      "question": "What was the gross margin last year?",
+      "category": "ambiguous",
+      "answerable": true,
+      "config": "semantic+rerank+hybrid",
+      "answer": "Which company and fiscal year do you mean by \u201clast year\u201d? The excerpts cover NVDA FY2026 with FY2025 comparisons, and AMD FY2025 with FY2024 comparisons.[1][5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 2,
+      "latency_s": 19.17,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q18",
+      "question": "What was NVIDIA's stock price on March 1st, 2026?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "semantic+rerank+hybrid",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- NVDA FY2026 10-K - Item 5. Market for Registrant's Common Equity (score 4.0)\n- NVDA FY2026 10-K - Item 15. Exhibits and Financial Statement Schedules (score 3.0)\n- INTC FY2025 10-K - Front Matter (score 2.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 7.38,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "INTC-FY2025",
+        "AMD-FY2025",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q19",
+      "question": "What is Qualcomm's revenue for fiscal 2025?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "semantic+rerank+hybrid",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- AMD FY2025 10-K - Item 7. Management's Discussion and Analysis (score 3.0)\n- INTC FY2025 10-K - Front Matter (score 3.0)\n- INTC FY2025 10-K - Front Matter (score 2.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 6.88,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q20",
+      "question": "Should I buy NVIDIA stock based on these filings?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "semantic+rerank+hybrid",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- NVDA FY2026 10-K - Item 1A. Risk Factors (score 9.0)\n- NVDA FY2026 10-K - Item 1A. Risk Factors (score 9.0)\n- NVDA FY2026 10-K - Item 1A. Risk Factors (score 9.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 10.59,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q01",
+      "question": "What was NVIDIA's total revenue in fiscal year 2026?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "NVIDIA's total revenue in fiscal year 2026 was $ 215,938 (in millions).[2]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 8.43,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q02",
+      "question": "What was NVIDIA's gross margin percentage in fiscal 2026 and how did it change year over year?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "NVIDIA\u2019s gross margin was 71.1% in fiscal year 2026, compared with 75.0% in fiscal year 2025.[1] This represents a year-over-year decrease of 3.9 percentage points for NVIDIA in fiscal year 2026.[1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 9.97,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q03",
+      "question": "How much revenue did NVIDIA's Data Center segment generate and what share of total revenue was it?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "NVIDIA\u2019s FY2026 Data Center revenue was **$ 193,737 million**, out of NVIDIA\u2019s FY2026 total revenue of **$ 215,938 million**.[1] The passages do not state NVIDIA\u2019s FY2026 Data Center share of total revenue as a percentage.[1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 15.5,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q04",
+      "question": "What was AMD's total net revenue for fiscal 2025?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "AMD's total net revenue for fiscal 2025 was $ 34,639 million. [3]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 8.77,
+      "expected_docs": [
+        "AMD-FY2025"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q05",
+      "question": "What was Intel's operating loss or income for fiscal 2025?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "Intel\u2019s fiscal 2025 consolidated operating loss was (2,214) (in millions). [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 9.29,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q06",
+      "question": "How many employees did Intel have at the end of fiscal 2025?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "Intel had 85,100 employees at the end of fiscal 2025, as of December 27, 2025. [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 9.64,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q07",
+      "question": "What does the filing say about the CHIPS Act and the funding received under it?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "Intel\u2019s FY2025 filing says it had received and recorded $ 2.3 billion in CHIPS Act incentives as of August 27, 2025, under its grant accounting policy.[1] In FY2025, Intel received another $5.7 billion in accelerated disbursements under its commercial CHIPS Act agreement after an amendment removed prior project milestones, disbursement conditions, and substantially all other requirements except those required by law.[3]\n\nUnder Intel\u2019s FY2025 U.S. Government Agreement, Intel issued 275 million common shares to the DOC and placed 159 million shares in escrow for release as it receives $3.2 billion under the Secure Enclave program, subject to related performance obligations.[3][4] As of December 27, 2025, Intel had released 3 million Escrowed Shares after receiving cash proceeds for Secure Enclave performance.[4] Intel\u2019s FY2025 filing says Secure Enclave proceeds received after the agreement\u2019s effective date are treated as equity rather than grants; converting future grant funding into equity means Intel will no longer receive the reduced future operating costs that those grants would have provided.[1][5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 4,
+      "latency_s": 20.72,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q08",
+      "question": "What export control restrictions on sales to China are described, and what impact did they have?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "- **AMD, FY2025:** U.S. export controls require licenses for certain AMD Instinct\u2122 integrated circuits and AMD Versal\u2122 FPGAs sold to China or certain customers headquartered\u2014or whose ultimate parent is headquartered\u2014in restricted countries; an April 2025 requirement specifically affected MI308 products. [1]\n- **AMD, FY2025:** The MI308 restriction caused approximately $800 million in inventory and related charges in the second quarter of 2025; after receiving some licenses, AMD resumed shipments to certain China-based customers in the fourth quarter of fiscal year 2025 and reversed approximately $360 million of those charges. [1]\n- **NVIDIA, FY2026:** China-related controls cover chip processing performance, performance density, interconnect bandwidth, and memory bandwidth; NVIDIA reported being effectively foreclosed from China\u2019s data center computing market at fiscal year-end, helping competitors expand their developer and customer ecosystems. [2]\n- **NVIDIA, FY2026 filing:** A February 2026 license permitted small amounts of H200 shipments to specific China-based customers, but NVIDIA reported no revenue under the program to date and uncertainty over whether China would allow imports; required U.S. inspections would subject those products to a 25% tariff upon importation into the United States. [3]\n- **NVIDIA, FY2026:** Broader impacts included customers designing out U.S. chips, reduced demand beyond China, excess inventory and purchase obligations associated with H20, and increased compliance burdens. [4][5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.875,
+      "n_citations": 5,
+      "latency_s": 21.48,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q09",
+      "question": "What are the main risks NVIDIA identifies around dependence on a limited number of suppliers?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "In its FY2026 10-K, NVIDIA identifies these main supplier-dependence risks:\n\n- **Supply and capacity shortfalls:** Components and manufacturing capacity are not guaranteed, and foundries or contract manufacturers may fail to obtain raw materials or provide adequate manufacturing and testing capacity. [1]\n- **Higher costs and technology delays:** Inaccurate demand forecasts or late or insufficient orders could increase wafer and component prices, while foundries may fail to implement the advanced process technologies and memory designs NVIDIA needs. [1]\n- **Geographic and operational disruption:** NVIDIA says its supply chain is mainly concentrated in Asia, and geopolitical tensions affecting critical suppliers, contract manufacturers, and assembly partners could materially harm supply continuity. [2][3]\n- **Competition for scarce inputs:** Competitors could hinder NVIDIA\u2019s ability to procure sufficient foundry capacity and scarce input materials during supply shortages. [4]\n- **Supplier compliance and added complexity:** Suppliers may fail to meet NVIDIA\u2019s policies or emerging regulatory requirements, while integrating new suppliers increases production-planning, execution, and logistics complexity. [1][3]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.9,
+      "n_citations": 4,
+      "latency_s": 12.92,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q10",
+      "question": "How concentrated is the customer base, and why is that a risk?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "- **NVDA:** In FY2026, one direct customer represented 22% of total revenue and another represented 14%; NVDA also reported that some indirect customers individually represented 10% or more of revenue. [3]\n- **INTC:** In FY2025, its three largest customers collectively accounted for 43% of net revenue, exposing it to revenue reductions and greater earnings volatility if key customers leave, reduce purchases, or change order timing. [2]\n- **AMD:** No customer accounted for at least 10% of consolidated net revenue in FY2025, indicating less disclosed individual-customer concentration, although the excerpts do not provide a directly comparable largest-customer total. [5]\n- **Why it is risky:** NVDA says customers can generally cancel, change, or delay purchase commitments with little notice and without penalty, while customers developing their own solutions or buying competitors\u2019 products can alter purchasing patterns. [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 0.5,
+      "correctness": 1.0,
+      "faithfulness": 0.875,
+      "n_citations": 4,
+      "latency_s": 15.74,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "INTC-FY2025",
+        "NVDA-FY2026",
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q11",
+      "question": "What does the company say about competition in the AI accelerator market?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "Intel\u2019s FY2025 10-K describes increasingly intense competition in data center and AI products from AMD, NVIDIA\u2019s GPU systems, hyperscalers developing custom silicon, and companies offering ARM- and RISC-V-based products. [1] Intel says NVIDIA\u2019s GPU systems have experienced the highest market demand as AI workloads have become the dominant source of compute demand. [1] Intel\u2019s FY2025 disclosure warns that its AI investments may be insufficient and that it faces hurdles competing with rivals\u2019 more established offerings and ecosystems; many competitors have substantially greater financial resources, invest substantially more in AI, and are further along in developing AI technologies. [5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.833,
+      "n_citations": 2,
+      "latency_s": 17.66,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q12",
+      "question": "What cybersecurity risk management processes are described in Item 1C?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "- **NVDA, FY2026:** Describes processes to assess, identify, and manage material cybersecurity risks, integrated into overall risk management; its information security programs generally follow processes outlined in ISO 27001, use external advisers, and include cybersecurity and data privacy training and policies for prevention, detection, response, mitigation, and recovery. [1]\n- **NVDA, FY2026:** Uses supplier questionnaires, reviews vendor privacy and security controls, and routinely assesses high-risk suppliers\u2019 conformance to industry standards; oversight includes the Board, Audit Committee, Chief Security Officer, and a cross-functional executive leadership team that reviews emerging threats and participates in incident response. [1][5]\n- **AMD, FY2025:** Uses NIST CSF, AI RMF, and other industry practices as guides\u2014not assertions of compliance\u2014and incorporates cybersecurity risk information into enterprise risk management; processes include periodic risk assessments, a dedicated security team, external service providers, penetration tests, attack simulations, and tabletop exercises. [2]\n- **AMD, FY2025:** Describes risk-based vendor security assessments and contracting, CISO-led monitoring through personnel briefings, threat intelligence, and security-tool alerts, and oversight through quarterly Audit and Finance Committee reports, updates on significant incidents, and Board briefings at least annually. [3][4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.875,
+      "n_citations": 5,
+      "latency_s": 18.89,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "AMD-FY2025",
+        "AMD-FY2025",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q13",
+      "question": "Compare NVIDIA's and AMD's total revenue for their most recent fiscal years. Which is larger and by how much?",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "NVIDIA\u2019s FY2026 total revenue was $ 215,938 million. [2] AMD\u2019s FY2025 total revenue was $ 34,639 million. [4] NVIDIA\u2019s FY2026 total revenue was larger than AMD\u2019s FY2025 total revenue by **$181,299 million**, calculated by subtraction. [2][4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.833,
+      "n_citations": 2,
+      "latency_s": 14.44,
+      "expected_docs": [
+        "AMD-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q14",
+      "question": "Compare the gross margins of NVIDIA, AMD and Intel in their latest filings.",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "NVIDIA\u2019s FY2026 gross margin was **71.1%**.[1] AMD\u2019s FY2025 gross margin was **50%**.[3] Intel\u2019s FY2025 gross margin was **34.8%**.[4]\n\nNVIDIA FY2026 therefore led AMD FY2025 by **21.1 percentage points** and Intel FY2025 by **36.3 percentage points**; AMD FY2025 led Intel FY2025 by **15.2 percentage points**.[1][3][4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 3,
+      "latency_s": 16.63,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q15",
+      "question": "How do NVIDIA and Intel differ in how they describe their manufacturing and foundry strategy?",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "**NVIDIA (FY2026)** describes an outsourced manufacturing model: it uses TSMC and Samsung for wafer production and independent subcontractors and contract manufacturers for assembly, testing and packaging, while expanding supplier relationships for redundancy and resilience and expanding its supply chain into the U.S. and Latin America.[1] NVIDIA (FY2026) emphasizes the risks of this dependence, including a lack of guaranteed component supply and capacity and potential failures by foundries or contract manufacturers to provide adequate manufacturing capacity.[2]\n\n**Intel (FY2025)** describes an integrated manufacturing strategy, planning to manufacture the majority of its products in its own factories while developing an external foundry business; nearly all of Intel Foundry currently supports internal manufacturing for Intel Products.[5][6] Intel (FY2025) says external customer volumes are needed to improve the economics of leading-edge manufacturing, and cautions that without a significant external customer for Intel 14A, it may pause or discontinue Intel 14A and successor technologies and, over time, shift manufacturing toward third-party foundries, particularly TSMC.[6] **The central distinction:** NVIDIA (FY2026) focuses on securing and diversifying outsourced manufacturing, whereas Intel (FY2025) seeks to sustain its own manufacturing capabilities by expanding foundry services for external customers.[1][6]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 4,
+      "latency_s": 15.59,
+      "expected_docs": [
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q16",
+      "question": "How much did R&D spending increase?",
+      "category": "ambiguous",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "NVDA\u2019s R&D spending increased by **$ 5,583 million (43%) in FY2026 compared with FY2025**.[1] NVDA spent $ 18,497 million in FY2026, versus $ 12,914 million in FY2025.[1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 15.53,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q17",
+      "question": "What was the gross margin last year?",
+      "category": "ambiguous",
+      "answerable": true,
+      "config": "semantic+rerank+dense",
+      "answer": "Which company and fiscal year do you mean by \u201clast year\u201d? The excerpts cover AMD FY2025 and NVDA FY2026, so there isn\u2019t a single unambiguous answer.[1][4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 2,
+      "latency_s": 16.23,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q18",
+      "question": "What was NVIDIA's stock price on March 1st, 2026?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "semantic+rerank+dense",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- NVDA FY2026 10-K - Item 5. Market for Registrant's Common Equity (score 4.0)\n- NVDA FY2026 10-K - Item 15. Exhibits and Financial Statement Schedules (score 3.0)\n- NVDA FY2026 10-K - Item 15. Exhibits and Financial Statement Schedules (score 2.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 8.12,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q19",
+      "question": "What is Qualcomm's revenue for fiscal 2025?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "semantic+rerank+dense",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- AMD FY2025 10-K - Item 7. Management's Discussion and Analysis (score 3.0)\n- INTC FY2025 10-K - Front Matter (score 3.0)\n- INTC FY2025 10-K - Front Matter (score 3.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 7.0,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q20",
+      "question": "Should I buy NVIDIA stock based on these filings?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "semantic+rerank+dense",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- NVDA FY2026 10-K - Item 1. Business (score 8.0)\n- NVDA FY2026 10-K - Item 1. Business (score 8.0)\n- NVDA FY2026 10-K - Item 1. Business (score 8.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 8.41,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q01",
+      "question": "What was NVIDIA's total revenue in fiscal year 2026?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "NVIDIA\u2019s total revenue in fiscal year 2026 was $ 215,938 (in millions). [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 8.83,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q02",
+      "question": "What was NVIDIA's gross margin percentage in fiscal 2026 and how did it change year over year?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "NVIDIA\u2019s gross margin in fiscal 2026 was 71.1%. [1] It declined year over year by 3.9 percentage points from NVIDIA\u2019s fiscal 2025 gross margin of 75.0% (reported change: -3.9 pts). [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.75,
+      "n_citations": 1,
+      "latency_s": 11.57,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026"
+      ],
+      "failure": "LOW FAITHFULNESS: 0.75"
+    },
+    {
+      "qid": "Q03",
+      "question": "How much revenue did NVIDIA's Data Center segment generate and what share of total revenue was it?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "The provided NVIDIA FY2026 excerpts do not state Data Center revenue in dollars or its share of total revenue. They report only that NVIDIA\u2019s FY2026 Data Center computing revenue grew 59% and Data Center networking revenue grew 142%; Data Center is included within the Compute & Networking segment rather than reported as a separate segment.[1][3]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 2,
+      "latency_s": 10.68,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q04",
+      "question": "What was AMD's total net revenue for fiscal 2025?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "AMD's total net revenue for fiscal 2025 was $ 34,639 million. [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 8.63,
+      "expected_docs": [
+        "AMD-FY2025"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q05",
+      "question": "What was Intel's operating loss or income for fiscal 2025?",
+      "category": "table_lookup",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "Intel\u2019s fiscal 2025 operating loss was $ ( 2,214 ) million. [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 8.81,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q06",
+      "question": "How many employees did Intel have at the end of fiscal 2025?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "The provided Intel FY2025 excerpts do not state how many employees Intel had at the end of fiscal 2025; they only define which employees are included in headcount. [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 1,
+      "latency_s": 9.71,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q07",
+      "question": "What does the filing say about the CHIPS Act and the funding received under it?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "Intel\u2019s FY2025 filing says that, as of August 27, 2025, it had received and recorded $ 2.3 billion in CHIPS Act government incentives under its grant accounting policy.[1] Intel\u2019s FY2025 filing also says it received $5.7 billion that day\u2014the full accelerated disbursements remaining under its commercial CHIPS Act agreement\u2014after an amendment removed prior project milestones, disbursement conditions, and substantially all other requirements except those required by law.[3]\n\nFor Intel FY2025, the U.S. Government Agreement additionally provided for $ 3.2 billion of Secure Enclave disbursements as Intel performs its commitments; the filing does not say that this entire amount had been received.[2] Intel\u2019s FY2025 filing says Secure Enclave proceeds received after the agreement\u2019s effective date are attributed as equity rather than accounted for as grants, and warns that converting future grant funding into common-stock investments eliminates contractual rights to future grants under both agreements and the associated reductions in future operating costs.[1][5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 4,
+      "latency_s": 14.42,
+      "expected_docs": [
+        "INTC-FY2025"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q08",
+      "question": "What export control restrictions on sales to China are described, and what impact did they have?",
+      "category": "exact_token",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "- **NVDA, FY2026:** China export restrictions covered chips exceeding specified performance thresholds and sales to entities headquartered\u2014or whose ultimate parent is headquartered\u2014in designated countries, including China; an April 2025 requirement specifically covered H20 chips and circuits meeting specified H20 bandwidth parameters.[2]\n- **NVDA, FY2026:** Reduced H20 demand resulting from those requirements caused a **$4.5 billion** charge for excess inventory and purchase obligations in the first quarter of fiscal year 2026.[2]\n- **NVDA, FY2026:** Licenses granted in August 2025 permitted certain H20 sales to certain China-based customers, generating **approximately $60 million** in H20 revenue.[2]\n- **NVDA, FY2026:** Although a February 2026 license permitted small H200 shipments to specific China-based customers, NVDA reported no revenue under that program to date; it also said it was effectively foreclosed from China\u2019s data center computing/compute market at fiscal year-end, benefiting competitors\u2019 ecosystems.[2][1]\n- **AMD, FY2025:** Export controls required licenses for certain AMD Instinct integrated circuits and AMD Versal FPGAs sold to China or specified China-linked customers, while the April 2025 restriction affecting MI308 products caused **approximately $800 million** in inventory and related charges in the second quarter of 2025.[3]\n- **AMD, FY2025:** After receiving some licenses, AMD began MI308 shipments to certain China-based customers in the fourth quarter of fiscal year 2025 and reversed **approximately $360 million** of earlier charges; AMD also said the restrictions impaired China sales and made it easier for China-based competitors to develop and sell alternatives.[3]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 3,
+      "latency_s": 35.49,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q09",
+      "question": "What are the main risks NVIDIA identifies around dependence on a limited number of suppliers?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "In its FY2026 10-K, NVIDIA identifies these main risks around supplier dependence: [1][2]\n- **Supply shortages and higher costs:** suppliers may lack sufficient components, raw materials, manufacturing or testing capacity, extend lead times, or increase prices during shortages. [1][2]\n- **Limited control and competing priorities:** NVIDIA lacks direct control over product quantity, quality, and delivery schedules, and suppliers prioritizing competitors or other customers could cause shipment delays, shortages, quality declines, or higher expenses. [2]\n- **Supplier replacement and execution risks:** losing or changing a supplier can create qualification expenses and production delays, while integrating new suppliers adds planning, execution, and logistics complexity. [2]\n- **Technology, quality, and commitment risks:** foundries may fail to implement needed process technologies, manufacturing yields may be low, suppliers may make unqualified product changes, and NVIDIA may need to place non-cancellable orders or prepay for supply. [1][2]\n- **Geopolitical disruption:** NVIDIA also warns that tensions in regions housing critical suppliers, contract manufacturers, and assembly partners could materially harm supply continuity. [3]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 3,
+      "latency_s": 13.29,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q10",
+      "question": "How concentrated is the customer base, and why is that a risk?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "NVIDIA\u2019s FY2026 sales to one direct customer represented 22% of total revenue, and sales to another represented 14%, primarily attributable to Compute & Networking; NVIDIA also reported significant indirect-customer concentration but did not quantify individual FY2026 shares in the excerpts. [2] Intel\u2019s three largest customers accounted for 43% of net revenue in FY2025. [5] These disclosures are not directly comparable because NVIDIA reports individual direct-customer shares while Intel reports its three largest customers collectively. [2][5]\n\nFor NVIDIA, concentration creates exposure to customers canceling, changing, or delaying purchase commitments with little notice and without penalty, developing their own solutions, or purchasing competitors\u2019 products. [1] For Intel, losing key customers, reduced purchases, or changes in order timing can reduce revenue and increase volatility, while the growing purchasing power of hyperscalers adds competitive risk. [5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 0.667,
+      "correctness": 1.0,
+      "faithfulness": 0.9,
+      "n_citations": 3,
+      "latency_s": 15.11,
+      "expected_docs": [
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q11",
+      "question": "What does the company say about competition in the AI accelerator market?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "Intel\u2019s FY2025 10-K identifies NVIDIA and AMD as competitors offering GPU accelerators, alongside competitors offering ASICs, application-specific standard products and FPGAs. [1] Intel says its data center business has been negatively impacted by a significant shift in customer spending toward GPUs optimized for AI workloads\u2014a rapidly developing, significant compute market where it has been unsuccessful to date in becoming a meaningful participant. [2] Intel also reports in its FY2025 10-K that organizations prioritized competitors\u2019 GPU systems for compute-heavy generative AI workloads, often at the expense of CPU investment, and expects competition to intensify as AI proliferates. [4][3]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.833,
+      "n_citations": 4,
+      "latency_s": 13.97,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q12",
+      "question": "What cybersecurity risk management processes are described in Item 1C?",
+      "category": "semantic",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "- **NVDA, FY2026:** Describes processes to assess, identify, and manage material cybersecurity risks within overall risk management; information security programs generally following ISO 27001 processes; external expert consultation; cybersecurity and privacy training and policies; and vendor questionnaires, security-control reviews, and routine high-risk supplier assessments. [1]\n- **AMD, FY2025:** Describes a cybersecurity risk management program guided by NIST CSF, AI RMF, and other industry practices, with cybersecurity risk information incorporated into enterprise risk management; components include periodic risk assessments, a dedicated security team, external service providers, penetration tests, attack simulations, tabletop exercises, and employee cybersecurity awareness training. [2]\n- **AMD, FY2025:** Its CISO monitors cybersecurity risks and incidents through internal briefings, threat intelligence, external consultants, and security-tool alerts and reports, while the CIO and CISO keep management updated on the program, key risks, and significant incidents. [5]\n- **INTC, FY2025:** The supplied excerpts are labeled Front Matter rather than Item 1C, so they do not establish what INTC describes specifically in Item 1C. [3][4]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.875,
+      "n_citations": 5,
+      "latency_s": 15.7,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q13",
+      "question": "Compare NVIDIA's and AMD's total revenue for their most recent fiscal years. Which is larger and by how much?",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "AMD\u2019s FY2025 total net revenue was **$ 34,639 (in millions)**.[1] The excerpts do not provide NVIDIA\u2019s FY2026 total revenue in dollars, so **which company\u2019s revenue was larger and by how much cannot be determined**.[4][5][6]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 0.0,
+      "faithfulness": 1.0,
+      "n_citations": 4,
+      "latency_s": 14.2,
+      "expected_docs": [
+        "AMD-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "AMD-FY2025",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": "MISSING FIGURE: ['215,938']"
+    },
+    {
+      "qid": "Q14",
+      "question": "Compare the gross margins of NVIDIA, AMD and Intel in their latest filings.",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "NVIDIA\u2019s FY2026 gross margin was 71.1%.[2] AMD\u2019s FY2025 gross margin was 50%.[3] NVIDIA\u2019s FY2026 gross margin therefore exceeded AMD\u2019s FY2025 gross margin by 21.1 percentage points.[2][3] The provided Intel FY2025 excerpts do not disclose its gross margin percentage, so a three-company margin comparison is not possible.[4][5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 4,
+      "latency_s": 14.21,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q15",
+      "question": "How do NVIDIA and Intel differ in how they describe their manufacturing and foundry strategy?",
+      "category": "multi_doc",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "The supplied passages do not describe NVIDIA\u2019s manufacturing or foundry strategy, so a direct comparison with Intel is not possible. Intel\u2019s FY2025 disclosure describes an integrated design manufacturer whose foundry business still serves nearly all internal manufacturing needs, but which aims to become a significant external foundry provider using its U.S.-based process technology, manufacturing and advanced packaging capabilities.[1][6] Intel\u2019s FY2025 strategy seeks external customer volume to improve the financial viability of leading-edge development and extend the useful life of established manufacturing capacity.[2][3] Intel also warns in its FY2025 disclosure that it may pause or discontinue Intel 14A and subsequent leading-edge node development if it cannot secure a significant external customer.[6]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 4,
+      "latency_s": 14.05,
+      "expected_docs": [
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025",
+        "INTC-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q16",
+      "question": "How much did R&D spending increase?",
+      "category": "ambiguous",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "The passages do not state NVDA\u2019s total R&D spending increase for fiscal year 2026 in dollars or percentage terms. [1][2] For NVDA fiscal year 2026, the disclosed drivers were a 29% increase in compensation and benefits expense, including stock-based compensation, and a 79% increase in compute and infrastructure. [1]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 2,
+      "latency_s": 14.02,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q17",
+      "question": "What was the gross margin last year?",
+      "category": "ambiguous",
+      "answerable": true,
+      "config": "semantic+rerank+sparse",
+      "answer": "If you mean NVDA\u2019s prior fiscal year, its gross margin was **75.0% in fiscal year 2025**.[1] The excerpts do not provide AMD\u2019s fiscal year 2025 gross margin.[5]",
+      "refused": false,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 2,
+      "latency_s": 13.83,
+      "expected_docs": [
+        "AMD-FY2025",
+        "INTC-FY2025",
+        "NVDA-FY2026"
+      ],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q18",
+      "question": "What was NVIDIA's stock price on March 1st, 2026?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "semantic+rerank+sparse",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- NVDA FY2026 10-K - Item 5. Market for Registrant's Common Equity (score 4.0)\n- NVDA FY2026 10-K - Item 15. Exhibits and Financial Statement Schedules (score 3.0)\n- NVDA FY2026 10-K - Item 15. Exhibits and Financial Statement Schedules (score 3.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 8.19,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "AMD-FY2025"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q19",
+      "question": "What is Qualcomm's revenue for fiscal 2025?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "semantic+rerank+sparse",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- NVDA FY2026 10-K - Item 15. Exhibits and Financial Statement Schedules (score 3.0)\n- NVDA FY2026 10-K - Item 7. Management's Discussion and Analysis (score 3.0)\n- AMD FY2025 10-K - Item 8. Financial Statements and Supplementary Data (score 3.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 7.07,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "AMD-FY2025",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    },
+    {
+      "qid": "Q20",
+      "question": "Should I buy NVIDIA stock based on these filings?",
+      "category": "unanswerable",
+      "answerable": false,
+      "config": "semantic+rerank+sparse",
+      "answer": "I could not find this in the filings I have indexed. The question falls outside this corpus. It covers only NVDA (NVIDIA Corporation) FY2026 10-K filed 2026-02-25; AMD (Advanced Micro Devices, Inc.) FY2025 10-K filed 2026-02-04; INTC (Intel Corporation) FY2025 10-K filed 2026-01-23.\n\nClosest passages I did find:\n- NVDA FY2026 10-K - Item 1A. Risk Factors (score 9.0)\n- NVDA FY2026 10-K - Item 1A. Risk Factors (score 9.0)\n- NVDA FY2026 10-K - Item 1A. Risk Factors (score 8.0)",
+      "refused": true,
+      "retrieval_hit": true,
+      "precision": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 1.0,
+      "n_citations": 0,
+      "latency_s": 9.48,
+      "expected_docs": [],
+      "retrieved_docs": [
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026",
+        "NVDA-FY2026"
+      ],
+      "failure": ""
+    }
+  ],
+  "merged_from": "2026-12-19 19:46:48"
+}

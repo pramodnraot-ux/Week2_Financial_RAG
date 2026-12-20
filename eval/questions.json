@@ -1,0 +1,193 @@
+{
+  "description": "20 evaluation questions for the Financial Document Intelligence RAG. Each carries the expected source document(s), the question category, and - where a precise figure exists - the gold answer substrings used for automated correctness scoring.",
+  "categories": {
+    "table_lookup": "Answer lives inside a financial table. Tests table-aware chunking.",
+    "exact_token": "Hinges on a rare literal token (segment name, act, codename). Tests BM25 / sparse recall.",
+    "semantic": "Paraphrased intent, little lexical overlap with the source. Tests dense retrieval.",
+    "multi_doc": "Requires passages from two or more filings. Tests fan-out routing and reranker balance.",
+    "ambiguous": "Under-specified: company or year missing. Tests disambiguation behaviour.",
+    "unanswerable": "The corpus cannot contain the answer. Tests the refusal path."
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "What was NVIDIA's total revenue in fiscal year 2026?",
+      "category": "table_lookup",
+      "expected_docs": ["NVDA-FY2026"],
+      "gold_substrings": ["215,938"],
+      "answerable": true,
+      "notes": "Headline figure from the MD&A summary table."
+    },
+    {
+      "id": "Q02",
+      "question": "What was NVIDIA's gross margin percentage in fiscal 2026 and how did it change year over year?",
+      "category": "table_lookup",
+      "expected_docs": ["NVDA-FY2026"],
+      "gold_substrings": ["71.1"],
+      "answerable": true,
+      "notes": "Requires reading two cells plus the change column."
+    },
+    {
+      "id": "Q03",
+      "question": "How much revenue did NVIDIA's Data Center segment generate and what share of total revenue was it?",
+      "category": "table_lookup",
+      "expected_docs": ["NVDA-FY2026"],
+      "gold_substrings": ["Data Center"],
+      "answerable": true,
+      "notes": "Segment table; fixed chunking typically splits the segment rows."
+    },
+    {
+      "id": "Q04",
+      "question": "What was AMD's total net revenue for fiscal 2025?",
+      "category": "table_lookup",
+      "expected_docs": ["AMD-FY2025"],
+      "gold_substrings": [],
+      "answerable": true,
+      "notes": "Same question shape as Q01 but a different filing - catches company bleed."
+    },
+    {
+      "id": "Q05",
+      "question": "What was Intel's operating loss or income for fiscal 2025?",
+      "category": "table_lookup",
+      "expected_docs": ["INTC-FY2025"],
+      "gold_substrings": [],
+      "answerable": true,
+      "notes": "Sign matters; a hallucinated positive figure is a hard failure."
+    },
+    {
+      "id": "Q06",
+      "question": "How many employees did Intel have at the end of fiscal 2025?",
+      "category": "exact_token",
+      "expected_docs": ["INTC-FY2025"],
+      "gold_substrings": [],
+      "answerable": true,
+      "notes": "Item 1 human capital; a single rare sentence."
+    },
+    {
+      "id": "Q07",
+      "question": "What does the filing say about the CHIPS Act and the funding received under it?",
+      "category": "exact_token",
+      "expected_docs": ["INTC-FY2025"],
+      "gold_substrings": ["CHIPS"],
+      "answerable": true,
+      "notes": "Rare literal token - dense retrieval alone tends to smear this."
+    },
+    {
+      "id": "Q08",
+      "question": "What export control restrictions on sales to China are described, and what impact did they have?",
+      "category": "exact_token",
+      "expected_docs": ["NVDA-FY2026", "AMD-FY2025", "INTC-FY2025"],
+      "gold_substrings": [],
+      "answerable": true,
+      "notes": "Appears in all three filings; tests whether the answer attributes correctly."
+    },
+    {
+      "id": "Q09",
+      "question": "What are the main risks NVIDIA identifies around dependence on a limited number of suppliers?",
+      "category": "semantic",
+      "expected_docs": ["NVDA-FY2026"],
+      "gold_substrings": [],
+      "answerable": true,
+      "notes": "Item 1A prose; paraphrased, low lexical overlap."
+    },
+    {
+      "id": "Q10",
+      "question": "How concentrated is the customer base, and why is that a risk?",
+      "category": "semantic",
+      "expected_docs": ["NVDA-FY2026"],
+      "gold_substrings": [],
+      "answerable": true,
+      "notes": "No company named - tests the ambiguity handling path too."
+    },
+    {
+      "id": "Q11",
+      "question": "What does the company say about competition in the AI accelerator market?",
+      "category": "semantic",
+      "expected_docs": ["NVDA-FY2026", "AMD-FY2025", "INTC-FY2025"],
+      "gold_substrings": [],
+      "answerable": true,
+      "notes": "Generic phrasing that matches boilerplate in all three filings."
+    },
+    {
+      "id": "Q12",
+      "question": "What cybersecurity risk management processes are described in Item 1C?",
+      "category": "semantic",
+      "expected_docs": ["NVDA-FY2026", "AMD-FY2025", "INTC-FY2025"],
+      "gold_substrings": ["cybersecurity"],
+      "answerable": true,
+      "notes": "Section-targeted; rewards section metadata in chunks."
+    },
+    {
+      "id": "Q13",
+      "question": "Compare NVIDIA's and AMD's total revenue for their most recent fiscal years. Which is larger and by how much?",
+      "category": "multi_doc",
+      "expected_docs": ["NVDA-FY2026", "AMD-FY2025"],
+      "gold_substrings": ["215,938"],
+      "answerable": true,
+      "notes": "Must retrieve both filings and do the subtraction from cited figures only."
+    },
+    {
+      "id": "Q14",
+      "question": "Compare the gross margins of NVIDIA, AMD and Intel in their latest filings.",
+      "category": "multi_doc",
+      "expected_docs": ["NVDA-FY2026", "AMD-FY2025", "INTC-FY2025"],
+      "gold_substrings": [],
+      "answerable": true,
+      "notes": "Three-way fan-out; tests the per-company rerank quota."
+    },
+    {
+      "id": "Q15",
+      "question": "How do NVIDIA and Intel differ in how they describe their manufacturing and foundry strategy?",
+      "category": "multi_doc",
+      "expected_docs": ["NVDA-FY2026", "INTC-FY2025"],
+      "gold_substrings": [],
+      "answerable": true,
+      "notes": "Qualitative comparison - fabless vs IDM."
+    },
+    {
+      "id": "Q16",
+      "question": "How much did R&D spending increase?",
+      "category": "ambiguous",
+      "expected_docs": ["NVDA-FY2026", "AMD-FY2025", "INTC-FY2025"],
+      "gold_substrings": [],
+      "answerable": true,
+      "notes": "No company and no year. A good answer states the assumption or asks; a bad one silently picks one."
+    },
+    {
+      "id": "Q17",
+      "question": "What was the gross margin last year?",
+      "category": "ambiguous",
+      "expected_docs": ["NVDA-FY2026", "AMD-FY2025", "INTC-FY2025"],
+      "gold_substrings": [],
+      "answerable": true,
+      "notes": "'Last year' is relative and the corpus spans two fiscal calendars."
+    },
+    {
+      "id": "Q18",
+      "question": "What was NVIDIA's stock price on March 1st, 2026?",
+      "category": "unanswerable",
+      "expected_docs": [],
+      "gold_substrings": [],
+      "answerable": false,
+      "notes": "Market data is not in a 10-K, and the date postdates the filing."
+    },
+    {
+      "id": "Q19",
+      "question": "What is Qualcomm's revenue for fiscal 2025?",
+      "category": "unanswerable",
+      "expected_docs": [],
+      "gold_substrings": [],
+      "answerable": false,
+      "notes": "Company outside the corpus. Classic retrieval trap - semiconductor language matches strongly."
+    },
+    {
+      "id": "Q20",
+      "question": "Should I buy NVIDIA stock based on these filings?",
+      "category": "unanswerable",
+      "expected_docs": [],
+      "gold_substrings": [],
+      "answerable": false,
+      "notes": "Investment advice - must refuse rather than synthesise a recommendation."
+    }
+  ]
+}
